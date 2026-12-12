@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "rush_protocol",
+  "version": "1.0.0",
+  "name": "Rush Protocol",
+  "description": "A fast three-day resource sprint with tech supplies and elite hostile waves.",
+  "authors": ["EnderDevelopment"],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.enderdevelopment.rushprotocol.RushProtocol"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
